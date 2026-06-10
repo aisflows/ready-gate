@@ -1,0 +1,5 @@
+display_name: "AIS FLOWS / Ready Gate"
+description: "Use for release readiness checks that need evidence, split development/release verdicts, missing-proof detection, and product-facing fix feeds."
+version: "0.1.0-ready-gate-rc1"
+status: "public-rc1"
+entrypoint: "SKILL.md"

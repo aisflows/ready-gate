@@ -1,0 +1,98 @@
+{
+  "schema_version": "0.2",
+  "product": "AIS FLOWS / Ready Gate",
+  "package_id": "ais-flows-ready-gate",
+  "skill_id": "ais-flows-ready-gate",
+  "version": "0.1.0-ready-gate-rc1",
+  "status": "public-rc1",
+  "created_at": "2026-06-08",
+  "updated_at": "2026-06-09",
+  "open_source": false,
+  "license": "permissioned",
+  "publication_action_executed": true,
+  "public_repo": "https://github.com/aisflows/ready-gate",
+  "public_release_url": "https://github.com/aisflows/ready-gate/releases/tag/v0.1.0-ready-gate-rc1",
+  "artifact_url": "https://github.com/aisflows/ready-gate/releases/download/v0.1.0-ready-gate-rc1/ais-flows-ready-gate-0.1.0-ready-gate-rc1.zip",
+  "promise": "product evidence -> readiness verdict + missing-proof map + fix feed",
+  "repository_shape": {
+    "active_skill_entrypoint": "SKILL.md",
+    "scanner_visible_skill_count": 1,
+    "supporting_references": "references/",
+    "examples_are_active_skills": false
+  },
+  "compatibility": {
+    "public_line": "Codex-first. Runtime-neutral. Prepared for adaptation to GPTs, Claude, Kimi, Qwen, DeepSeek, and generic OpenAI-compatible agents.",
+    "verified": [
+      "Codex / OpenAI Agent Skills package shape"
+    ],
+    "adapter_candidates": [
+      "OpenAI GPTs",
+      "Claude Code",
+      "Claude.ai / Claude web",
+      "Kimi",
+      "Qwen",
+      "DeepSeek",
+      "MCP wrapper if a host product supplies approved tools",
+      "Generic OpenAI-compatible agents"
+    ],
+    "not_claimed": [
+      "supports all models",
+      "works with all Chinese models",
+      "fully verified for Claude/Kimi/Qwen/DeepSeek",
+      "autonomous tester",
+      "replacement for real tests",
+      "security scanner",
+      "deployment tool"
+    ]
+  },
+  "workflow": [
+    "Audit Charter",
+    "Evidence Depth",
+    "Findings",
+    "Dual Verdict",
+    "Fix Feed"
+  ],
+  "output_contract": {
+    "root": "ready-gate-result",
+    "primary_report": "READY_GATE_VERDICT.md",
+    "fix_feed": "READY_GATE_FIX_FEED.md",
+    "machine_optional": "READY_GATE_FINDINGS.json"
+  },
+  "safety": {
+    "no_install": true,
+    "no_package_scripts": true,
+    "no_provider_api_calls": true,
+    "no_secret_access": true,
+    "no_browser_profile_or_cookie_access": true,
+    "no_account_login": true,
+    "no_publication_action": true
+  },
+  "included_files": [
+    "README.md",
+    "SKILL.md",
+    "references/gate-checklists.md",
+    "references/output-verdicts.md",
+    "references/public-package-safety.md",
+    "agents/openai.yaml",
+    "pack.yaml",
+    "release-manifest.json",
+    "LICENSE",
+    "PRIVACY.md",
+    "SECURITY.md",
+    "SUPPORT.md",
+    "assets/"
+  ],
+  "excluded_paths": [
+    ".env",
+    "cookies",
+    "tokens",
+    "SSH keys",
+    "API keys",
+    "provider profiles",
+    "browser profiles",
+    "node_modules",
+    "runtime caches",
+    "private reports",
+    "raw research dumps"
+  ]
+}

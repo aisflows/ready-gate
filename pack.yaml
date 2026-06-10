@@ -1,0 +1,90 @@
+id: ais-flows-ready-gate
+public_name: AIS FLOWS / Ready Gate
+brand: AIS FLOWS
+version: 0.1.0-ready-gate-rc1
+status: public-rc1
+publication_action_executed: true
+open_source: false
+license: permissioned
+author: AIS FLOWS
+summary_ru: "Evidence-based readiness gate для AI-агентов: проверка готовности продукта, split verdict, missing-proof map и fix feed."
+summary_en: "Evidence-based readiness gate for AI agents: release readiness checks, split verdicts, missing-proof detection, and actionable fix feeds."
+promise: "product evidence -> readiness verdict + missing-proof map + fix feed"
+usage_model: "Attach this repository or copy SKILL.md with its references folder into an agent session, then provide the target product, stage, available evidence, and forbidden actions."
+compatibility_public_line: "Codex-first. Runtime-neutral. Prepared for adaptation to GPTs, Claude, Kimi, Qwen, DeepSeek, and generic OpenAI-compatible agents."
+verified_environment:
+  - "Codex / OpenAI Agent Skills package shape"
+adapter_candidates:
+  - "OpenAI GPTs"
+  - "Claude Code"
+  - "Claude.ai / Claude web"
+  - "Kimi"
+  - "Qwen"
+  - "DeepSeek"
+  - "MCP wrapper if a host product supplies approved tools"
+  - "Generic OpenAI-compatible agents"
+not_claimed:
+  - "supports all models"
+  - "works with all Chinese models"
+  - "fully verified for Claude/Kimi/Qwen/DeepSeek"
+  - "autonomous tester"
+  - "replacement for real tests"
+  - "security scanner"
+  - "deployment tool"
+workflow:
+  - step: 1
+    name: Audit Charter
+    source_path: SKILL.md
+    output: selected gates, target stage, forbidden actions, missing evidence
+  - step: 2
+    name: Evidence Depth
+    source_path: references/gate-checklists.md
+    output: runtime freshness, audit depth, coverage map, evidence counter
+  - step: 3
+    name: Findings
+    source_path: SKILL.md
+    output: Observed / Constraint / Inference / Verdict / Evidence gap findings
+  - step: 4
+    name: Dual Verdict
+    source_path: references/output-verdicts.md
+    output: development baseline verdict and release verdict
+  - step: 5
+    name: Fix Feed
+    source_path: SKILL.md
+    output: product-facing fix feed and not-facts-without-evidence
+output_contract:
+  root: ready-gate-result
+  primary_report: READY_GATE_VERDICT.md
+  fix_feed: READY_GATE_FIX_FEED.md
+  machine_optional: READY_GATE_FINDINGS.json
+safety:
+  no_install: true
+  no_package_scripts: true
+  no_provider_api_calls: true
+  no_secret_access: true
+  no_browser_profile_or_cookie_access: true
+  no_account_login: true
+  no_publication_action: true
+repository_shape:
+  active_skill_entrypoint: SKILL.md
+  scanner_visible_skill_count: 1
+  references_path: references/
+  examples_are_not_active_skills: true
+release_decision:
+  state: public-rc1
+  github_release_url: "https://github.com/aisflows/ready-gate/releases/tag/v0.1.0-ready-gate-rc1"
+  artifact_url: "https://github.com/aisflows/ready-gate/releases/download/v0.1.0-ready-gate-rc1/ais-flows-ready-gate-0.1.0-ready-gate-rc1.zip"
+artifacts:
+  required:
+    - README.md
+    - SKILL.md
+    - references/gate-checklists.md
+    - references/output-verdicts.md
+    - references/public-package-safety.md
+    - agents/openai.yaml
+    - pack.yaml
+    - release-manifest.json
+    - LICENSE
+    - SECURITY.md
+    - PRIVACY.md
+    - SUPPORT.md
