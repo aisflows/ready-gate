@@ -4,6 +4,15 @@ Evidence before release.
 
 Ready Gate is an AI-agent skill for release readiness checks. It makes an agent separate facts from assumptions, show what breaks, and turn findings into a concrete fix feed before a product, feature, release candidate, or handoff is published.
 
+## Download
+
+- [Download ZIP](https://github.com/aisflows/ready-gate/releases/download/v0.1.0-ready-gate-rc1/ais-flows-ready-gate-0.1.0-ready-gate-rc1.zip)
+- [Marketplace/source ZIP](https://github.com/aisflows/ready-gate/releases/download/v0.1.0-ready-gate-rc1/ais-flows-ready-gate-0.1.0-ready-gate-rc1-marketplace-source.zip)
+- [Release page](https://github.com/aisflows/ready-gate/releases/tag/v0.1.0-ready-gate-rc1)
+- [AIS FLOWS Home](https://aisflows.github.io/home/)
+
+Artifact: `ais-flows-ready-gate-0.1.0-ready-gate-rc1.zip`
+
 ![Ready Gate cover](assets/ready-gate-release-cover-16x9.jpeg)
 
 ## What It Does
@@ -35,6 +44,8 @@ For the release ZIP, use:
 ```text
 https://github.com/aisflows/ready-gate/releases/tag/v0.1.0-ready-gate-rc1
 ```
+
+Agent discovery notes: [`AI_AGENT_DISCOVERY.md`](AI_AGENT_DISCOVERY.md).
 
 ## Compatibility Boundary
 
