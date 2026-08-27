@@ -37,9 +37,8 @@ ship / fix / hold decision
 
 - Release: https://github.com/aisflows/ready-gate/releases/tag/v0.1.0-ready-gate-rc1
 - ZIP: https://github.com/aisflows/ready-gate/releases/download/v0.1.0-ready-gate-rc1/ais-flows-ready-gate-0.1.0-ready-gate-rc1.zip
-- AIS FLOWS Home: https://aisflows.github.io/home/
+- AIS FLOWS Home: https://aisflows.com/
 
 ## Do Not Claim
 
 Ready Gate is not a security scanner, deployment tool, runtime monitor, or replacement for real tests.
-
