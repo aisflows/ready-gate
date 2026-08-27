@@ -9,7 +9,7 @@ Ready Gate is an AI-agent skill for release readiness checks. It makes an agent 
 - [Download ZIP](https://github.com/aisflows/ready-gate/releases/download/v0.1.0-ready-gate-rc1/ais-flows-ready-gate-0.1.0-ready-gate-rc1.zip)
 - [Marketplace/source ZIP](https://github.com/aisflows/ready-gate/releases/download/v0.1.0-ready-gate-rc1/ais-flows-ready-gate-0.1.0-ready-gate-rc1-marketplace-source.zip)
 - [Release page](https://github.com/aisflows/ready-gate/releases/tag/v0.1.0-ready-gate-rc1)
-- [AIS FLOWS Home](https://aisflows.github.io/home/)
+- [AIS FLOWS Home](https://aisflows.com/)
 
 Artifact: `ais-flows-ready-gate-0.1.0-ready-gate-rc1.zip`
 
